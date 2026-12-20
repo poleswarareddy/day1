@@ -17,8 +17,3 @@
 
 # #variable not starts with number
  
-def add_ten(): 
-    total = 0  
-    total = total + 10 
-    print(total)
-add_ten()
